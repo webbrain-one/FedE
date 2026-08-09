@@ -1,3 +1,5 @@
+
+
 ********************** **Note** **********************
 
 We move our code repository to [zjukg/FedE](https://github.com/zjukg/FedE), and maintain this project there. If you are interested in this code, please go to [zjukg/FedE](https://github.com/zjukg/FedE).
@@ -18,7 +20,7 @@ This repository is the implementation of IJCKG 2021 paper: [FedE: Embedding Know
 + tqdm
 
 ## Data
-We put our experimential datasets in ``./data``, and give data details in its README.
+We put our experimental datasets in ``./data``, and give data details in its README.
 
 ## Training and Testing
 
@@ -70,4 +72,3 @@ If you use or extend our work, please cite the following paper:
   bibsource = {dblp computer science bibliography, https://dblp.org}
 }
 ```
-
